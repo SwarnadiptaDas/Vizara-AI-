@@ -1,0 +1,9 @@
+streamlit
+yt-dlp
+openai-whisper
+google-generativeai
+langchain
+chromadb
+sentence-transformers
+python-dotenv
+torch
